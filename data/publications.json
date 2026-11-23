@@ -1,27 +1,5 @@
 [
   {
-    "title": "Benchmarking Graph Neural Networks in Solving Hard Constraint Satisfaction Problems",
-    "authors": [
-      "Geri Skenderi",
-      "Lorenzo Buffoni",
-      "Francesco D'Amico",
-      "David Machado",
-      "Raffaele Marino",
-      "Matteo Negri",
-      "Federico Ricci-Tersenghi",
-      "Carlo Lucibello",
-      "Maria Chiara Angelini"
-    ],
-    "year": 2026,
-    "venue": "arXiv preprint",
-    "type": "preprint",
-    "doi": "10.48550/arxiv.2602.18419",
-    "citations": 5,
-    "url": "https://doi.org/10.48550/arxiv.2602.18419",
-    "arxiv": "2602.18419",
-    "selected": false
-  },
-  {
     "title": "Quantum work statistics and coherence effects in quenched bosonic Josephson junctions",
     "authors": [
       "Mattia Orlandini",
@@ -30,11 +8,13 @@
       "Beatrice Donelli"
     ],
     "year": 2026,
+    "date": "2026-11-16",
     "venue": "Quantum Science and Technology",
     "type": "article",
     "doi": "10.1088/2058-9565/aeb56b",
-    "citations": 0,
     "url": "https://doi.org/10.1088/2058-9565/aeb56b",
+    "citations": 0,
+    "openalex": "https://openalex.org/W7165652953",
     "selected": false
   },
   {
@@ -53,28 +33,16 @@
       "Lorenzo Spinelli"
     ],
     "year": 2026,
-    "venue": "arXiv preprint",
+    "date": "2026-09-17",
+    "venue": "arXiv",
     "type": "preprint",
     "doi": "10.48550/arxiv.2609.19786",
-    "citations": 0,
     "url": "https://doi.org/10.48550/arxiv.2609.19786",
+    "pdf": "https://arxiv.org/pdf/2609.19786",
+    "citations": 0,
+    "openalex": "https://openalex.org/W7213591212",
     "arxiv": "2609.19786",
     "selected": false
-  },
-  {
-    "title": "A short review on the maximum clique problem algorithms with classical, AI, and quantum methods",
-    "authors": [
-      "Raffaele Marino",
-      "Lorenzo Buffoni",
-      "Bogdán Zaválnij"
-    ],
-    "year": 2026,
-    "venue": "Communications Physics",
-    "type": "article",
-    "doi": "10.1038/s42005-026-02606-7",
-    "citations": 14,
-    "url": "https://doi.org/10.1038/s42005-026-02606-7",
-    "selected": true
   },
   {
     "title": "Conditioning in generative quantum denoising diffusion models",
@@ -85,12 +53,33 @@
       "Gabriele De Chiara"
     ],
     "year": 2026,
+    "date": "2026-07-27",
     "venue": "Quantum Science and Technology",
     "type": "article",
     "doi": "10.1088/2058-9565/ae8881",
-    "citations": 3,
     "url": "https://doi.org/10.1088/2058-9565/ae8881",
+    "pdf": "https://iopscience.iop.org/article/10.1088/2058-9565/ae8881/pdf",
+    "citations": 3,
+    "openalex": "https://openalex.org/W4415254688",
     "selected": false
+  },
+  {
+    "title": "A short review on the maximum clique problem algorithms with classical, AI, and quantum methods",
+    "authors": [
+      "Raffaele Marino",
+      "Lorenzo Buffoni",
+      "Bogdán Zaválnij"
+    ],
+    "year": 2026,
+    "date": "2026-07-16",
+    "venue": "Communications Physics",
+    "type": "article",
+    "doi": "10.1038/s42005-026-02606-7",
+    "url": "https://doi.org/10.1038/s42005-026-02606-7",
+    "pdf": "https://www.nature.com/articles/s42005-026-02606-7.pdf",
+    "citations": 14,
+    "openalex": "https://openalex.org/W4392934673",
+    "selected": true
   },
   {
     "title": "Spectral Autoencoders",
@@ -101,11 +90,13 @@
       "Lorenzo Buffoni"
     ],
     "year": 2026,
-    "venue": "IEEE Complexity in Engineering (COMPENG)",
+    "date": "2026-07-01",
+    "venue": "Complexity in Engineering (COMPENG)",
     "type": "conference",
     "doi": "10.1109/compeng69955.2026.11766133",
-    "citations": 0,
     "url": "https://doi.org/10.1109/compeng69955.2026.11766133",
+    "citations": 0,
+    "openalex": "https://openalex.org/W7225819231",
     "selected": false
   },
   {
@@ -119,11 +110,14 @@
       "Raffaele Marino"
     ],
     "year": 2026,
-    "venue": "arXiv preprint",
+    "date": "2026-06-22",
+    "venue": "arXiv",
     "type": "preprint",
     "doi": "10.48550/arxiv.2606.23550",
-    "citations": 0,
     "url": "https://doi.org/10.48550/arxiv.2606.23550",
+    "pdf": "https://arxiv.org/pdf/2606.23550",
+    "citations": 0,
+    "openalex": "https://openalex.org/W7165681492",
     "arxiv": "2606.23550",
     "selected": false
   },
@@ -141,11 +135,14 @@
       "Lorenzo Franchi"
     ],
     "year": 2026,
+    "date": "2026-05-18",
     "venue": "Orthodontics and Craniofacial Research",
     "type": "article",
     "doi": "10.1111/ocr.70142",
-    "citations": 1,
     "url": "https://doi.org/10.1111/ocr.70142",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ocr.70142",
+    "citations": 1,
+    "openalex": "https://openalex.org/W7161563236",
     "selected": false
   },
   {
@@ -157,11 +154,14 @@
       "Stefano Gherardini"
     ],
     "year": 2026,
-    "venue": "arXiv preprint",
+    "date": "2026-05-12",
+    "venue": "arXiv",
     "type": "preprint",
     "doi": "10.48550/arxiv.2605.12124",
-    "citations": 1,
     "url": "https://doi.org/10.48550/arxiv.2605.12124",
+    "pdf": "https://arxiv.org/pdf/2605.12124",
+    "citations": 1,
+    "openalex": "https://openalex.org/W7161051864",
     "arxiv": "2605.12124",
     "selected": false
   },
@@ -176,11 +176,14 @@
       "Raffaele Marino"
     ],
     "year": 2026,
-    "venue": "arXiv preprint",
+    "date": "2026-05-11",
+    "venue": "arXiv",
     "type": "preprint",
     "doi": "10.48550/arxiv.2605.10613",
-    "citations": 2,
     "url": "https://doi.org/10.48550/arxiv.2605.10613",
+    "pdf": "https://arxiv.org/pdf/2605.10613",
+    "citations": 2,
+    "openalex": "https://openalex.org/W7160886991",
     "arxiv": "2605.10613",
     "selected": false
   },
@@ -196,11 +199,13 @@
       "Pier Paolo Panti"
     ],
     "year": 2026,
-    "venue": "Chaos, Solitons & Fractals",
+    "date": "2026-04-18",
+    "venue": "Chaos Solitons & Fractals",
     "type": "article",
     "doi": "10.1016/j.chaos.2026.118356",
-    "citations": 4,
     "url": "https://doi.org/10.1016/j.chaos.2026.118356",
+    "citations": 4,
+    "openalex": "https://openalex.org/W7154837981",
     "selected": false
   },
   {
@@ -214,11 +219,13 @@
       "Duccio Fanelli"
     ],
     "year": 2026,
+    "date": "2026-04-09",
     "venue": "Communications Physics",
     "type": "article",
     "doi": "10.1038/s42005-026-02614-7",
-    "citations": 6,
     "url": "https://doi.org/10.1038/s42005-026-02614-7",
+    "citations": 6,
+    "openalex": "https://openalex.org/W7152369163",
     "selected": true
   },
   {
@@ -233,11 +240,38 @@
       "Raffaele Marino"
     ],
     "year": 2026,
-    "venue": "Machine Learning: Science and Technology",
+    "date": "2026-03-09",
+    "venue": "Machine Learning Science and Technology",
     "type": "article",
     "doi": "10.1088/2632-2153/ae493a",
-    "citations": 3,
     "url": "https://doi.org/10.1088/2632-2153/ae493a",
+    "citations": 3,
+    "openalex": "https://openalex.org/W7131082616",
+    "selected": false
+  },
+  {
+    "title": "Benchmarking Graph Neural Networks in Solving Hard Constraint Satisfaction Problems",
+    "authors": [
+      "Geri Skenderi",
+      "Lorenzo Buffoni",
+      "Francesco D'Amico",
+      "David Machado",
+      "Raffaele Marino",
+      "Matteo Negri",
+      "Federico Ricci‐Tersenghi",
+      "Carlo Lucibello",
+      "Maria Chiara Angelini"
+    ],
+    "year": 2026,
+    "date": "2026-02-20",
+    "venue": "arXiv",
+    "type": "preprint",
+    "doi": "10.48550/arxiv.2602.18419",
+    "url": "https://doi.org/10.48550/arxiv.2602.18419",
+    "pdf": "https://arxiv.org/pdf/2602.18419",
+    "citations": 5,
+    "openalex": "https://openalex.org/W7131101568",
+    "arxiv": "2602.18419",
     "selected": false
   },
   {
@@ -252,11 +286,13 @@
       "Raffaele Marino"
     ],
     "year": 2025,
-    "venue": "Machine Learning: Science and Technology",
+    "date": "2025-09-17",
+    "venue": "Machine Learning Science and Technology",
     "type": "article",
     "doi": "10.1088/2632-2153/ae0244",
-    "citations": 5,
     "url": "https://doi.org/10.1088/2632-2153/ae0244",
+    "citations": 5,
+    "openalex": "https://openalex.org/W4413923299",
     "selected": false
   },
   {
@@ -269,11 +305,14 @@
       "Lorenzo Buffoni"
     ],
     "year": 2025,
-    "venue": "Physical Review E",
+    "date": "2025-06-23",
+    "venue": "Physical review. E",
     "type": "article",
     "doi": "10.1103/lffq-ylgz",
-    "citations": 10,
     "url": "https://doi.org/10.1103/lffq-ylgz",
+    "pdf": "https://arxiv.org/pdf/2410.22212",
+    "citations": 11,
+    "openalex": "https://openalex.org/W4404341767",
     "selected": false
   },
   {
@@ -285,11 +324,13 @@
       "Lorenzo Buffoni"
     ],
     "year": 2025,
+    "date": "2025-05-21",
     "venue": "Computer Physics Communications",
     "type": "article",
     "doi": "10.1016/j.cpc.2025.109676",
-    "citations": 1,
     "url": "https://doi.org/10.1016/j.cpc.2025.109676",
+    "citations": 1,
+    "openalex": "https://openalex.org/W4410552639",
     "selected": false
   },
   {
@@ -306,11 +347,13 @@
       "Teresa Giani"
     ],
     "year": 2025,
+    "date": "2025-04-03",
     "venue": "Pediatric Drugs",
     "type": "article",
     "doi": "10.1007/s40272-025-00693-7",
-    "citations": 8,
     "url": "https://doi.org/10.1007/s40272-025-00693-7",
+    "citations": 8,
+    "openalex": "https://openalex.org/W4409181299",
     "selected": false
   },
   {
@@ -320,11 +363,13 @@
       "Michele Campisi"
     ],
     "year": 2025,
+    "date": "2025-04-01",
     "venue": "Quantum Science and Technology",
     "type": "article",
     "doi": "10.1088/2058-9565/adc3bb",
-    "citations": 4,
     "url": "https://doi.org/10.1088/2058-9565/adc3bb",
+    "citations": 4,
+    "openalex": "https://openalex.org/W4408701578",
     "selected": false
   },
   {
@@ -339,11 +384,14 @@
       "Duccio Fanelli"
     ],
     "year": 2025,
+    "date": "2025-03-18",
     "venue": "Neural Computation",
     "type": "article",
     "doi": "10.1162/neco_a_01744",
-    "citations": 9,
     "url": "https://doi.org/10.1162/neco_a_01744",
+    "pdf": "https://arxiv.org/pdf/2406.16453",
+    "citations": 9,
+    "openalex": "https://openalex.org/W4408098205",
     "selected": false
   },
   {
@@ -354,11 +402,13 @@
       "Nicolò Defenu"
     ],
     "year": 2024,
+    "date": "2024-09-11",
     "venue": "Physical Review Letters",
     "type": "article",
     "doi": "10.1103/physrevlett.133.113401",
-    "citations": 20,
     "url": "https://doi.org/10.1103/physrevlett.133.113401",
+    "citations": 20,
+    "openalex": "https://openalex.org/W4402439805",
     "selected": false
   },
   {
@@ -371,11 +421,14 @@
       "Duccio Fanelli"
     ],
     "year": 2024,
-    "venue": "Machine Learning: Science and Technology",
+    "date": "2024-09-01",
+    "venue": "Machine Learning Science and Technology",
     "type": "article",
     "doi": "10.1088/2632-2153/ad7f26",
-    "citations": 14,
     "url": "https://doi.org/10.1088/2632-2153/ad7f26",
+    "pdf": "https://iopscience.iop.org/article/10.1088/2632-2153/ad7f26/pdf",
+    "citations": 14,
+    "openalex": "https://openalex.org/W4402789438",
     "selected": true
   },
   {
@@ -386,11 +439,14 @@
       "Stefano Gherardini"
     ],
     "year": 2024,
+    "date": "2024-06-20",
     "venue": "Physical Review Research",
     "type": "article",
     "doi": "10.1103/physrevresearch.6.023296",
-    "citations": 3,
     "url": "https://doi.org/10.1103/physrevresearch.6.023296",
+    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevResearch.6.023296",
+    "citations": 3,
+    "openalex": "https://openalex.org/W4399856408",
     "selected": false
   },
   {
@@ -403,11 +459,14 @@
       "Duccio Fanelli"
     ],
     "year": 2024,
-    "venue": "Chaos, Solitons & Fractals",
+    "date": "2024-05-22",
+    "venue": "Chaos Solitons & Fractals",
     "type": "article",
     "doi": "10.1016/j.chaos.2024.114998",
-    "citations": 8,
     "url": "https://doi.org/10.1016/j.chaos.2024.114998",
+    "pdf": "https://pure.unamur.be/ws/files/106468036/1-s2.0-S0960077924005502-main.pdf",
+    "citations": 8,
+    "openalex": "https://openalex.org/W4398194385",
     "selected": false
   },
   {
@@ -419,11 +478,13 @@
       "Duccio Fanelli"
     ],
     "year": 2024,
-    "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+    "date": "2024-03-22",
+    "venue": "Journal of Statistical Mechanics Theory and Experiment",
     "type": "article",
     "doi": "10.1088/1742-5468/ad1bea",
-    "citations": 10,
     "url": "https://doi.org/10.1088/1742-5468/ad1bea",
+    "citations": 10,
+    "openalex": "https://openalex.org/W4393072916",
     "selected": false
   },
   {
@@ -434,45 +495,14 @@
       "Stefano Gherardini"
     ],
     "year": 2024,
-    "venue": "Physical Review E",
+    "date": "2024-02-28",
+    "venue": "Physical review. E",
     "type": "article",
     "doi": "10.1103/physreve.109.024138",
-    "citations": 5,
     "url": "https://doi.org/10.1103/physreve.109.024138",
-    "selected": false
-  },
-  {
-    "title": "How a Student becomes a Teacher: learning and forgetting through Spectral methods",
-    "authors": [
-      "Lorenzo Giambagli",
-      "Lorenzo Buffoni",
-      "Lorenzo Chicchi",
-      "Duccio Fanelli"
-    ],
-    "year": 2023,
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
-    "type": "conference",
-    "doi": "10.52202/075280-2634",
+    "pdf": "https://arxiv.org/pdf/2310.05449",
     "citations": 5,
-    "url": "https://doi.org/10.52202/075280-2634",
-    "selected": false
-  },
-  {
-    "title": "Engineered Ordinary Differential Equations as Classification Algorithm (EODECA): thorough characterization and testing",
-    "authors": [
-      "Raffaele Marino",
-      "Lorenzo Buffoni",
-      "Lorenzo Chicchi",
-      "Lorenzo Giambagli",
-      "Duccio Fanelli"
-    ],
-    "year": 2023,
-    "venue": "arXiv preprint",
-    "type": "preprint",
-    "doi": "10.48550/arxiv.2312.14681",
-    "citations": 2,
-    "url": "https://doi.org/10.48550/arxiv.2312.14681",
-    "arxiv": "2312.14681",
+    "openalex": "https://openalex.org/W4392231957",
     "selected": false
   },
   {
@@ -496,11 +526,14 @@
       "Michael Kopp"
     ],
     "year": 2023,
+    "date": "2023-10-16",
     "venue": "Nature Machine Intelligence",
     "type": "article",
     "doi": "10.1038/s42256-023-00735-0",
-    "citations": 166,
     "url": "https://doi.org/10.1038/s42256-023-00735-0",
+    "pdf": "https://www.nature.com/articles/s42256-023-00735-0.pdf",
+    "citations": 170,
+    "openalex": "https://openalex.org/W4387673980",
     "selected": true
   },
   {
@@ -511,11 +544,14 @@
       "Stefano Gherardini"
     ],
     "year": 2023,
-    "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+    "date": "2023-06-01",
+    "venue": "Journal of Statistical Mechanics Theory and Experiment",
     "type": "article",
     "doi": "10.1088/1742-5468/acc4b2",
-    "citations": 7,
     "url": "https://doi.org/10.1088/1742-5468/acc4b2",
+    "pdf": "https://iopscience.iop.org/article/10.1088/1742-5468/acc4b2/pdf",
+    "citations": 7,
+    "openalex": "https://openalex.org/W4379537494",
     "selected": false
   },
   {
@@ -525,11 +561,14 @@
       "Michele Campisi"
     ],
     "year": 2023,
+    "date": "2023-03-23",
     "venue": "Quantum",
     "type": "article",
     "doi": "10.22331/q-2023-03-23-961",
-    "citations": 22,
     "url": "https://doi.org/10.22331/q-2023-03-23-961",
+    "pdf": "https://quantum-journal.org/papers/q-2023-03-23-961/pdf/",
+    "citations": 22,
+    "openalex": "https://openalex.org/W4360610623",
     "selected": false
   },
   {
@@ -540,11 +579,14 @@
       "Yasser Omar"
     ],
     "year": 2023,
+    "date": "2023-02-01",
     "venue": "Quantum Machine Intelligence",
     "type": "article",
     "doi": "10.1007/s42484-022-00090-0",
-    "citations": 11,
     "url": "https://doi.org/10.1007/s42484-022-00090-0",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s42484-022-00090-0.pdf",
+    "citations": 12,
+    "openalex": "https://openalex.org/W4318831612",
     "selected": false
   },
   {
@@ -554,43 +596,53 @@
       "Duccio Fanelli",
       "Lorenzo Giambagli",
       "Lorenzo Buffoni",
-      "Timoteo Carletti"
+      "Timotéo Carletti"
     ],
     "year": 2023,
-    "venue": "Chaos, Solitons & Fractals",
+    "date": "2023-01-17",
+    "venue": "Chaos Solitons & Fractals",
     "type": "article",
     "doi": "10.1016/j.chaos.2023.113128",
-    "citations": 9,
     "url": "https://doi.org/10.1016/j.chaos.2023.113128",
+    "pdf": "https://www.sciencedirect.com/science/article/pii/S0960077923000292",
+    "citations": 9,
+    "openalex": "https://openalex.org/W4318896513",
     "selected": false
   },
   {
-    "title": "Deep learning and alignment of spatially-resolved whole transcriptomes of single cells",
+    "title": "How a Student becomes a Teacher: learning and forgetting through Spectral methods",
     "authors": [
-      "Aviv Regev",
-      "Tommaso Biancalani",
-      "Gabriele Scalia",
-      "Lorenzo Buffoni"
+      "Lorenzo Giambagli",
+      "Lorenzo Buffoni",
+      "Lorenzo Chicchi",
+      "Duccio Fanelli"
     ],
-    "year": 2022,
-    "date": "2022-03-03",
-    "venue": "U.S. Patent Application 17/459,368",
-    "type": "patent",
+    "year": 2023,
+    "date": "2023-01-01",
+    "venue": "neural information processing systems",
+    "type": "conference",
+    "doi": "10.52202/075280-2634",
+    "url": "https://doi.org/10.52202/075280-2634",
+    "citations": 5,
+    "openalex": "https://openalex.org/W7133232221",
     "selected": false
   },
   {
     "title": "Enhancing Quantum Annealing via entanglement distribution",
     "authors": [
-      "Raúl Santos",
+      "Santos, Raúl",
       "Lorenzo Buffoni",
       "Yasser Omar"
     ],
     "year": 2022,
+    "date": "2022-12-05",
     "venue": "arXiv preprint",
     "type": "preprint",
     "doi": "10.48550/arxiv.2212.02465",
-    "citations": 2,
     "url": "https://doi.org/10.48550/arxiv.2212.02465",
+    "pdf": "https://arxiv.org/pdf/2212.02465",
+    "citations": 2,
+    "openalex": "https://openalex.org/W4310832015",
     "arxiv": "2212.02465",
     "selected": false
   },
@@ -603,11 +655,14 @@
       "Yasser Omar"
     ],
     "year": 2022,
+    "date": "2022-10-03",
     "venue": "Physical Review Letters",
     "type": "article",
     "doi": "10.1103/physrevlett.129.150602",
-    "citations": 32,
     "url": "https://doi.org/10.1103/physrevlett.129.150602",
+    "pdf": "https://arxiv.org/pdf/2203.09545",
+    "citations": 33,
+    "openalex": "https://openalex.org/W4221165577",
     "selected": true
   },
   {
@@ -620,11 +675,14 @@
       "Duccio Fanelli"
     ],
     "year": 2022,
+    "date": "2022-07-01",
     "venue": "Scientific Reports",
     "type": "article",
     "doi": "10.1038/s41598-022-14805-7",
-    "citations": 27,
     "url": "https://doi.org/10.1038/s41598-022-14805-7",
+    "pdf": "https://www.nature.com/articles/s41598-022-14805-7.pdf",
+    "citations": 27,
+    "openalex": "https://openalex.org/W4283746426",
     "selected": false
   },
   {
@@ -641,11 +699,14 @@
       "Filippo Caruso"
     ],
     "year": 2022,
+    "date": "2022-06-09",
     "venue": "Advanced Quantum Technologies",
     "type": "article",
     "doi": "10.1002/qute.202100140",
-    "citations": 27,
     "url": "https://doi.org/10.1002/qute.202100140",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/qute.202100140",
+    "citations": 27,
+    "openalex": "https://openalex.org/W3173541387",
     "note": "Front cover",
     "selected": false
   },
@@ -658,15 +719,17 @@
       "Filippo Caruso"
     ],
     "year": 2022,
+    "date": "2022-05-27",
     "venue": "Quantum Machine Intelligence",
     "type": "article",
     "doi": "10.1007/s42484-022-00068-y",
-    "citations": 50,
     "url": "https://doi.org/10.1007/s42484-022-00068-y",
+    "citations": 50,
+    "openalex": "https://openalex.org/W3192537824",
     "selected": false
   },
   {
-    "title": "Stepwise-edited, human melanoma models reveal mutations' effect on tumor and microenvironment",
+    "title": "Stepwise-edited, human melanoma models reveal mutations’ effect on tumor and microenvironment",
     "authors": [
       "Eran Hodis",
       "Elena Torlai Triglia",
@@ -684,17 +747,19 @@
       "Zoltan Maliga",
       "Connor A. Jacobson",
       "Ayal Hendel",
-      "Orit Rozenblatt-Rosen",
+      "Orit Rozenblatt–Rosen",
       "Martín C. Mihm",
       "Levi A. Garraway",
       "Aviv Regev"
     ],
     "year": 2022,
+    "date": "2022-04-28",
     "venue": "Science",
     "type": "article",
     "doi": "10.1126/science.abi8175",
-    "citations": 70,
     "url": "https://doi.org/10.1126/science.abi8175",
+    "citations": 70,
+    "openalex": "https://openalex.org/W4224994977",
     "selected": false
   },
   {
@@ -706,11 +771,28 @@
       "Filippo Caruso"
     ],
     "year": 2022,
+    "date": "2022-04-01",
     "venue": "Quantum Machine Intelligence",
     "type": "article",
     "doi": "10.1007/s42484-022-00066-0",
-    "citations": 36,
     "url": "https://doi.org/10.1007/s42484-022-00066-0",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s42484-022-00066-0.pdf",
+    "citations": 37,
+    "openalex": "https://openalex.org/W3198919925",
+    "selected": false
+  },
+  {
+    "title": "Deep learning and alignment of spatially-resolved whole transcriptomes of single cells",
+    "authors": [
+      "Aviv Regev",
+      "Tommaso Biancalani",
+      "Gabriele Scalia",
+      "Lorenzo Buffoni"
+    ],
+    "year": 2022,
+    "date": "2022-03-03",
+    "venue": "U.S. Patent Application 17/459,368",
+    "type": "patent",
     "selected": false
   },
   {
@@ -722,11 +804,13 @@
       "Filippo Caruso"
     ],
     "year": 2022,
+    "date": "2022-02-18",
     "venue": "Software Impacts",
     "type": "article",
     "doi": "10.1016/j.simpa.2022.100260",
-    "citations": 14,
     "url": "https://doi.org/10.1016/j.simpa.2022.100260",
+    "citations": 14,
+    "openalex": "https://openalex.org/W4212812315",
     "selected": false
   },
   {
@@ -739,11 +823,14 @@
       "Stefano Ruffo"
     ],
     "year": 2022,
-    "venue": "Chaos, Solitons & Fractals",
+    "date": "2022-02-12",
+    "venue": "Chaos Solitons & Fractals",
     "type": "article",
     "doi": "10.1016/j.chaos.2022.111890",
-    "citations": 9,
     "url": "https://doi.org/10.1016/j.chaos.2022.111890",
+    "pdf": "https://arxiv.org/pdf/2202.02593",
+    "citations": 9,
+    "openalex": "https://openalex.org/W4211187117",
     "selected": false
   },
   {
@@ -753,11 +840,14 @@
       "Michele Campisi"
     ],
     "year": 2022,
+    "date": "2022-01-23",
     "venue": "Journal of Statistical Physics",
     "type": "article",
     "doi": "10.1007/s10955-022-02877-8",
-    "citations": 17,
     "url": "https://doi.org/10.1007/s10955-022-02877-8",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s10955-022-02877-8.pdf",
+    "citations": 17,
+    "openalex": "https://openalex.org/W3170433343",
     "selected": false
   },
   {
@@ -768,11 +858,14 @@
       "Lorenzo Buffoni"
     ],
     "year": 2021,
+    "date": "2021-12-15",
     "venue": "IEEE International Conference on Big Data (BigData)",
     "type": "conference",
     "doi": "10.1109/bigdata52589.2021.9671582",
-    "citations": 3,
     "url": "https://doi.org/10.1109/bigdata52589.2021.9671582",
+    "pdf": "https://arxiv.org/pdf/2201.07978",
+    "citations": 3,
+    "openalex": "https://openalex.org/W4205646946",
     "selected": false
   },
   {
@@ -781,16 +874,18 @@
       "Lorenzo Chicchi",
       "Lorenzo Giambagli",
       "Lorenzo Buffoni",
-      "Timoteo Carletti",
+      "Timotéo Carletti",
       "Marco Ciavarella",
       "Duccio Fanelli"
     ],
     "year": 2021,
-    "venue": "Physical Review E",
+    "date": "2021-11-29",
+    "venue": "Physical review. E",
     "type": "article",
     "doi": "10.1103/physreve.104.054312",
-    "citations": 15,
     "url": "https://doi.org/10.1103/physreve.104.054312",
+    "citations": 15,
+    "openalex": "https://openalex.org/W3217017265",
     "selected": false
   },
   {
@@ -806,37 +901,29 @@
       "Charles R. Vanderburg",
       "Åsa Segerstolpe",
       "Meng Zhang",
-      "Inbal Avraham-Davidi",
-      "Sanja Vickovic",
+      "Inbal Avraham‐Davidi",
+      "Sanja Vicković",
       "Mor Nitzan",
       "Sai Ma",
-      "…",
+      "Ayshwarya Subramanian",
+      "Michał Lipiński",
+      "Jason D. Buenrostro",
+      "Nik Bear Brown",
+      "Duccio Fanelli",
+      "Xiaowei Zhuang",
+      "Evan Z. Macosko",
       "Aviv Regev"
     ],
     "year": 2021,
+    "date": "2021-10-28",
     "venue": "Nature Methods",
     "type": "article",
     "doi": "10.1038/s41592-021-01264-7",
-    "citations": 1043,
     "url": "https://doi.org/10.1038/s41592-021-01264-7",
+    "pdf": "https://www.nature.com/articles/s41592-021-01264-7.pdf",
+    "citations": 1055,
+    "openalex": "https://openalex.org/W3208940117",
     "code": "https://github.com/broadinstitute/Tangram",
-    "selected": true
-  },
-  {
-    "title": "Machine learning in spectral domain",
-    "authors": [
-      "Lorenzo Giambagli",
-      "Lorenzo Buffoni",
-      "Timoteo Carletti",
-      "Walter Nocentini",
-      "Duccio Fanelli"
-    ],
-    "year": 2021,
-    "venue": "Nature Communications",
-    "type": "article",
-    "doi": "10.1038/s41467-021-21481-0",
-    "citations": 52,
-    "url": "https://doi.org/10.1038/s41467-021-21481-0",
     "selected": true
   },
   {
@@ -846,12 +933,34 @@
       "Lorenzo Buffoni"
     ],
     "year": 2021,
-    "venue": "Physical Review E",
+    "date": "2021-08-09",
+    "venue": "Physical review. E",
     "type": "article",
     "doi": "10.1103/physreve.104.l022102",
-    "citations": 21,
     "url": "https://doi.org/10.1103/physreve.104.l022102",
+    "pdf": "https://arxiv.org/pdf/2011.01076",
+    "citations": 21,
+    "openalex": "https://openalex.org/W3177964586",
     "selected": false
+  },
+  {
+    "title": "Machine learning in spectral domain",
+    "authors": [
+      "Lorenzo Giambagli",
+      "Lorenzo Buffoni",
+      "Timotéo Carletti",
+      "Walter Nocentini",
+      "Duccio Fanelli"
+    ],
+    "year": 2021,
+    "date": "2021-02-26",
+    "venue": "Nature Communications",
+    "type": "article",
+    "doi": "10.1038/s41467-021-21481-0",
+    "url": "https://doi.org/10.1038/s41467-021-21481-0",
+    "citations": 52,
+    "openalex": "https://openalex.org/W3029818616",
+    "selected": true
   },
   {
     "title": "Mobility-based prediction of SARS-CoV-2 spreading",
@@ -862,11 +971,14 @@
       "Duccio Fanelli"
     ],
     "year": 2021,
-    "venue": "arXiv preprint",
+    "date": "2021-02-16",
+    "venue": "arXiv",
     "type": "preprint",
     "doi": "10.48550/arxiv.2102.08253",
-    "citations": 1,
     "url": "https://doi.org/10.48550/arxiv.2102.08253",
+    "pdf": "https://arxiv.org/pdf/2102.08253",
+    "citations": 1,
+    "openalex": "https://openalex.org/W3131989099",
     "arxiv": "2102.08253",
     "selected": false
   },
@@ -876,15 +988,18 @@
       "Lorenzo Buffoni"
     ],
     "year": 2021,
-    "venue": "PhD thesis, University of Florence",
+    "date": "2021-01-01",
+    "venue": "Florence Research (University of Florence)",
     "type": "thesis",
+    "url": "http://hdl.handle.net/2158/1227616",
     "citations": 0,
+    "openalex": "https://openalex.org/W3144559673",
     "selected": false
   },
   {
     "title": "Experimental characterization of the energetics of quantum logic gates",
     "authors": [
-      "V. Cimini",
+      "Valeria Cimini",
       "Stefano Gherardini",
       "Marco Barbieri",
       "Ilaria Gianani",
@@ -894,37 +1009,30 @@
       "Filippo Caruso"
     ],
     "year": 2020,
+    "date": "2020-12-04",
     "venue": "npj Quantum Information",
     "type": "article",
     "doi": "10.1038/s41534-020-00325-7",
-    "citations": 50,
     "url": "https://doi.org/10.1038/s41534-020-00325-7",
+    "citations": 50,
+    "openalex": "https://openalex.org/W3004264692",
     "selected": false
   },
   {
-    "title": "New trends in quantum machine learning",
+    "title": "New trends in quantum machine learning (a)",
     "authors": [
       "Lorenzo Buffoni",
       "Filippo Caruso"
     ],
     "year": 2020,
+    "date": "2020-12-01",
     "venue": "Europhysics Letters (EPL)",
     "type": "article",
     "doi": "10.1209/0295-5075/132/60004",
-    "citations": 43,
     "url": "https://doi.org/10.1209/0295-5075/132/60004",
-    "selected": false
-  },
-  {
-    "title": "Dissipation and asymmetry in non-equilibrium processes",
-    "authors": [
-      "Michele Campisi",
-      "Lorenzo Buffoni"
-    ],
-    "year": 2020,
-    "venue": "arXiv preprint",
-    "type": "preprint",
-    "citations": 1,
+    "pdf": "https://arxiv.org/pdf/2108.09664",
+    "citations": 43,
+    "openalex": "https://openalex.org/W3134447224",
     "selected": false
   },
   {
@@ -938,11 +1046,14 @@
       "M. H. S. Amin"
     ],
     "year": 2020,
-    "venue": "Machine Learning: Science and Technology",
+    "date": "2020-11-03",
+    "venue": "Machine Learning Science and Technology",
     "type": "article",
     "doi": "10.1088/2632-2153/aba220",
-    "citations": 75,
     "url": "https://doi.org/10.1088/2632-2153/aba220",
+    "pdf": "https://iopscience.iop.org/article/10.1088/2632-2153/aba220/pdf",
+    "citations": 75,
+    "openalex": "https://openalex.org/W3040214011",
     "selected": false
   },
   {
@@ -952,11 +1063,14 @@
       "Michele Campisi"
     ],
     "year": 2020,
+    "date": "2020-06-18",
     "venue": "Quantum Science and Technology",
     "type": "article",
     "doi": "10.1088/2058-9565/ab9755",
-    "citations": 96,
     "url": "https://doi.org/10.1088/2058-9565/ab9755",
+    "pdf": "https://arxiv.org/pdf/2003.02055",
+    "citations": 96,
+    "openalex": "https://openalex.org/W3028821650",
     "selected": false
   },
   {
@@ -968,28 +1082,34 @@
       "Michele Campisi"
     ],
     "year": 2019,
-    "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+    "date": "2019-09-01",
+    "venue": "Journal of Statistical Mechanics Theory and Experiment",
     "type": "article",
     "doi": "10.1088/1742-5468/ab3721",
-    "citations": 31,
     "url": "https://doi.org/10.1088/1742-5468/ab3721",
+    "pdf": "https://arxiv.org/pdf/1905.10262",
+    "citations": 31,
+    "openalex": "https://openalex.org/W2946344666",
     "selected": false
   },
   {
     "title": "PixelVAE++: Improved PixelVAE with Discrete Prior",
     "authors": [
-      "Hossein Sadeghi",
+      "Sadeghi, Hossein",
       "Evgeny Andriyash",
       "Walter Vinci",
       "Lorenzo Buffoni",
-      "M. H. Amin"
+      "M. H. S. Amin"
     ],
     "year": 2019,
-    "venue": "arXiv preprint",
+    "date": "2019-08-26",
+    "venue": "arXiv",
     "type": "preprint",
     "doi": "10.48550/arxiv.1908.09948",
-    "citations": 33,
     "url": "https://doi.org/10.48550/arxiv.1908.09948",
+    "pdf": "https://arxiv.org/pdf/1908.09948",
+    "citations": 33,
+    "openalex": "https://openalex.org/W2970324680",
     "arxiv": "1908.09948",
     "selected": false
   },
@@ -1003,11 +1123,14 @@
       "Michele Campisi"
     ],
     "year": 2019,
+    "date": "2019-02-21",
     "venue": "Physical Review Letters",
     "type": "article",
     "doi": "10.1103/physrevlett.122.070603",
-    "citations": 211,
     "url": "https://doi.org/10.1103/physrevlett.122.070603",
+    "pdf": "https://arxiv.org/pdf/1806.07814",
+    "citations": 211,
+    "openalex": "https://openalex.org/W2808750195",
     "selected": true
   },
   {
@@ -1022,11 +1145,14 @@
       "Stefano Ruffo"
     ],
     "year": 2018,
-    "venue": "Physical Review E",
+    "date": "2018-09-07",
+    "venue": "Physical review. E",
     "type": "article",
     "doi": "10.1103/physreve.98.032108",
-    "citations": 29,
     "url": "https://doi.org/10.1103/physreve.98.032108",
+    "pdf": "https://arxiv.org/pdf/1805.00773",
+    "citations": 29,
+    "openalex": "https://openalex.org/W2799155248",
     "selected": false
   }
 ]
