@@ -77,7 +77,7 @@
     "doi": "10.1038/s42005-026-02606-7",
     "url": "https://doi.org/10.1038/s42005-026-02606-7",
     "pdf": "https://www.nature.com/articles/s42005-026-02606-7.pdf",
-    "citations": 14,
+    "citations": 16,
     "openalex": "https://openalex.org/W4392934673",
     "selected": true
   },
@@ -190,7 +190,7 @@
   {
     "title": "Smart walkers in discrete space",
     "authors": [
-      "Gianluca Peri",
+      "G Péri",
       "Lorenzo Buffoni",
       "Giacomo Chiti",
       "Duccio Fanelli",
@@ -444,7 +444,7 @@
     "type": "article",
     "doi": "10.1103/physrevresearch.6.023296",
     "url": "https://doi.org/10.1103/physrevresearch.6.023296",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevResearch.6.023296",
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevResearch.6.023296",
     "citations": 3,
     "openalex": "https://openalex.org/W4399856408",
     "selected": false
@@ -532,7 +532,7 @@
     "doi": "10.1038/s42256-023-00735-0",
     "url": "https://doi.org/10.1038/s42256-023-00735-0",
     "pdf": "https://www.nature.com/articles/s42256-023-00735-0.pdf",
-    "citations": 170,
+    "citations": 172,
     "openalex": "https://openalex.org/W4387673980",
     "selected": true
   },
@@ -641,7 +641,7 @@
     "doi": "10.48550/arxiv.2212.02465",
     "url": "https://doi.org/10.48550/arxiv.2212.02465",
     "pdf": "https://arxiv.org/pdf/2212.02465",
-    "citations": 2,
+    "citations": 1,
     "openalex": "https://openalex.org/W4310832015",
     "arxiv": "2212.02465",
     "selected": false
@@ -724,7 +724,7 @@
     "type": "article",
     "doi": "10.1007/s42484-022-00068-y",
     "url": "https://doi.org/10.1007/s42484-022-00068-y",
-    "citations": 50,
+    "citations": 51,
     "openalex": "https://openalex.org/W3192537824",
     "selected": false
   },
@@ -758,7 +758,7 @@
     "type": "article",
     "doi": "10.1126/science.abi8175",
     "url": "https://doi.org/10.1126/science.abi8175",
-    "citations": 70,
+    "citations": 62,
     "openalex": "https://openalex.org/W4224994977",
     "selected": false
   },
@@ -777,7 +777,7 @@
     "doi": "10.1007/s42484-022-00066-0",
     "url": "https://doi.org/10.1007/s42484-022-00066-0",
     "pdf": "https://link.springer.com/content/pdf/10.1007/s42484-022-00066-0.pdf",
-    "citations": 37,
+    "citations": 39,
     "openalex": "https://openalex.org/W3198919925",
     "selected": false
   },
@@ -958,7 +958,7 @@
     "type": "article",
     "doi": "10.1038/s41467-021-21481-0",
     "url": "https://doi.org/10.1038/s41467-021-21481-0",
-    "citations": 52,
+    "citations": 53,
     "openalex": "https://openalex.org/W3029818616",
     "selected": true
   },
@@ -1014,7 +1014,7 @@
     "type": "article",
     "doi": "10.1038/s41534-020-00325-7",
     "url": "https://doi.org/10.1038/s41534-020-00325-7",
-    "citations": 50,
+    "citations": 51,
     "openalex": "https://openalex.org/W3004264692",
     "selected": false
   },
@@ -1031,7 +1031,7 @@
     "doi": "10.1209/0295-5075/132/60004",
     "url": "https://doi.org/10.1209/0295-5075/132/60004",
     "pdf": "https://arxiv.org/pdf/2108.09664",
-    "citations": 43,
+    "citations": 44,
     "openalex": "https://openalex.org/W3134447224",
     "selected": false
   },
@@ -1052,7 +1052,7 @@
     "doi": "10.1088/2632-2153/aba220",
     "url": "https://doi.org/10.1088/2632-2153/aba220",
     "pdf": "https://iopscience.iop.org/article/10.1088/2632-2153/aba220/pdf",
-    "citations": 75,
+    "citations": 77,
     "openalex": "https://openalex.org/W3040214011",
     "selected": false
   },
@@ -1069,7 +1069,7 @@
     "doi": "10.1088/2058-9565/ab9755",
     "url": "https://doi.org/10.1088/2058-9565/ab9755",
     "pdf": "https://arxiv.org/pdf/2003.02055",
-    "citations": 96,
+    "citations": 84,
     "openalex": "https://openalex.org/W3028821650",
     "selected": false
   },
@@ -1108,7 +1108,7 @@
     "doi": "10.48550/arxiv.1908.09948",
     "url": "https://doi.org/10.48550/arxiv.1908.09948",
     "pdf": "https://arxiv.org/pdf/1908.09948",
-    "citations": 33,
+    "citations": 36,
     "openalex": "https://openalex.org/W2970324680",
     "arxiv": "1908.09948",
     "selected": false
@@ -1129,7 +1129,7 @@
     "doi": "10.1103/physrevlett.122.070603",
     "url": "https://doi.org/10.1103/physrevlett.122.070603",
     "pdf": "https://arxiv.org/pdf/1806.07814",
-    "citations": 211,
+    "citations": 210,
     "openalex": "https://openalex.org/W2808750195",
     "selected": true
   },
