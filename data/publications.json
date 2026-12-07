@@ -1,5 +1,24 @@
 [
   {
+    "title": "Squeezing and adiabaticity breaking in time-dependent quantum harmonic oscillators",
+    "authors": [
+      "Mattia Orlandini",
+      "Beatrice Donelli",
+      "Lorenzo Buffoni",
+      "Stefano Gherardini"
+    ],
+    "year": 2026,
+    "date": "2026-12-02",
+    "venue": "New Journal of Physics",
+    "type": "article",
+    "doi": "10.1088/1367-2630/aec980",
+    "url": "https://doi.org/10.1088/1367-2630/aec980",
+    "pdf": "https://iopscience.iop.org/article/10.1088/1367-2630/aec980/pdf",
+    "citations": 1,
+    "openalex": "https://openalex.org/W7161051864",
+    "selected": false
+  },
+  {
     "title": "Quantum work statistics and coherence effects in quenched bosonic Josephson junctions",
     "authors": [
       "Mattia Orlandini",
@@ -77,7 +96,7 @@
     "doi": "10.1038/s42005-026-02606-7",
     "url": "https://doi.org/10.1038/s42005-026-02606-7",
     "pdf": "https://www.nature.com/articles/s42005-026-02606-7.pdf",
-    "citations": 16,
+    "citations": 17,
     "openalex": "https://openalex.org/W4392934673",
     "selected": true
   },
@@ -146,26 +165,6 @@
     "selected": false
   },
   {
-    "title": "Squeezing and adiabaticity breaking in time-dependent quantum harmonic oscillators",
-    "authors": [
-      "Mattia Orlandini",
-      "Beatrice Donelli",
-      "Lorenzo Buffoni",
-      "Stefano Gherardini"
-    ],
-    "year": 2026,
-    "date": "2026-05-12",
-    "venue": "arXiv",
-    "type": "preprint",
-    "doi": "10.48550/arxiv.2605.12124",
-    "url": "https://doi.org/10.48550/arxiv.2605.12124",
-    "pdf": "https://arxiv.org/pdf/2605.12124",
-    "citations": 1,
-    "openalex": "https://openalex.org/W7161051864",
-    "arxiv": "2605.12124",
-    "selected": false
-  },
-  {
     "title": "Exact Fixed-Point Constraints in Neural-ODEs: Injecting Prior Knowledge into the Network Parameters",
     "authors": [
       "Feliciano Giuseppe Pacifico",
@@ -224,7 +223,7 @@
     "type": "article",
     "doi": "10.1038/s42005-026-02614-7",
     "url": "https://doi.org/10.1038/s42005-026-02614-7",
-    "citations": 6,
+    "citations": 7,
     "openalex": "https://openalex.org/W7152369163",
     "selected": true
   },
@@ -291,7 +290,7 @@
     "type": "article",
     "doi": "10.1088/2632-2153/ae0244",
     "url": "https://doi.org/10.1088/2632-2153/ae0244",
-    "citations": 5,
+    "citations": 6,
     "openalex": "https://openalex.org/W4413923299",
     "selected": false
   },
@@ -352,7 +351,7 @@
     "type": "article",
     "doi": "10.1007/s40272-025-00693-7",
     "url": "https://doi.org/10.1007/s40272-025-00693-7",
-    "citations": 8,
+    "citations": 9,
     "openalex": "https://openalex.org/W4409181299",
     "selected": false
   },
@@ -532,7 +531,7 @@
     "doi": "10.1038/s42256-023-00735-0",
     "url": "https://doi.org/10.1038/s42256-023-00735-0",
     "pdf": "https://www.nature.com/articles/s42256-023-00735-0.pdf",
-    "citations": 172,
+    "citations": 177,
     "openalex": "https://openalex.org/W4387673980",
     "selected": true
   },
@@ -630,7 +629,7 @@
   {
     "title": "Enhancing Quantum Annealing via entanglement distribution",
     "authors": [
-      "Santos, Raúl",
+      "Raúl Santos",
       "Lorenzo Buffoni",
       "Yasser Omar"
     ],
@@ -681,7 +680,7 @@
     "doi": "10.1038/s41598-022-14805-7",
     "url": "https://doi.org/10.1038/s41598-022-14805-7",
     "pdf": "https://www.nature.com/articles/s41598-022-14805-7.pdf",
-    "citations": 27,
+    "citations": 28,
     "openalex": "https://openalex.org/W4283746426",
     "selected": false
   },
@@ -724,7 +723,7 @@
     "type": "article",
     "doi": "10.1007/s42484-022-00068-y",
     "url": "https://doi.org/10.1007/s42484-022-00068-y",
-    "citations": 51,
+    "citations": 53,
     "openalex": "https://openalex.org/W3192537824",
     "selected": false
   },
@@ -884,7 +883,7 @@
     "type": "article",
     "doi": "10.1103/physreve.104.054312",
     "url": "https://doi.org/10.1103/physreve.104.054312",
-    "citations": 15,
+    "citations": 16,
     "openalex": "https://openalex.org/W3217017265",
     "selected": false
   },
@@ -921,7 +920,7 @@
     "doi": "10.1038/s41592-021-01264-7",
     "url": "https://doi.org/10.1038/s41592-021-01264-7",
     "pdf": "https://www.nature.com/articles/s41592-021-01264-7.pdf",
-    "citations": 1055,
+    "citations": 1061,
     "openalex": "https://openalex.org/W3208940117",
     "code": "https://github.com/broadinstitute/Tangram",
     "selected": true
@@ -958,7 +957,7 @@
     "type": "article",
     "doi": "10.1038/s41467-021-21481-0",
     "url": "https://doi.org/10.1038/s41467-021-21481-0",
-    "citations": 53,
+    "citations": 54,
     "openalex": "https://openalex.org/W3029818616",
     "selected": true
   },
@@ -1014,12 +1013,12 @@
     "type": "article",
     "doi": "10.1038/s41534-020-00325-7",
     "url": "https://doi.org/10.1038/s41534-020-00325-7",
-    "citations": 51,
+    "citations": 52,
     "openalex": "https://openalex.org/W3004264692",
     "selected": false
   },
   {
-    "title": "New trends in quantum machine learning (a)",
+    "title": "New trends in quantum machine learning",
     "authors": [
       "Lorenzo Buffoni",
       "Filippo Caruso"
@@ -1031,7 +1030,7 @@
     "doi": "10.1209/0295-5075/132/60004",
     "url": "https://doi.org/10.1209/0295-5075/132/60004",
     "pdf": "https://arxiv.org/pdf/2108.09664",
-    "citations": 44,
+    "citations": 46,
     "openalex": "https://openalex.org/W3134447224",
     "selected": false
   },
@@ -1052,7 +1051,7 @@
     "doi": "10.1088/2632-2153/aba220",
     "url": "https://doi.org/10.1088/2632-2153/aba220",
     "pdf": "https://iopscience.iop.org/article/10.1088/2632-2153/aba220/pdf",
-    "citations": 77,
+    "citations": 78,
     "openalex": "https://openalex.org/W3040214011",
     "selected": false
   },
@@ -1095,7 +1094,7 @@
   {
     "title": "PixelVAE++: Improved PixelVAE with Discrete Prior",
     "authors": [
-      "Sadeghi, Hossein",
+      "Hossein Sadeghi",
       "Evgeny Andriyash",
       "Walter Vinci",
       "Lorenzo Buffoni",
@@ -1129,7 +1128,7 @@
     "doi": "10.1103/physrevlett.122.070603",
     "url": "https://doi.org/10.1103/physrevlett.122.070603",
     "pdf": "https://arxiv.org/pdf/1806.07814",
-    "citations": 210,
+    "citations": 212,
     "openalex": "https://openalex.org/W2808750195",
     "selected": true
   },
