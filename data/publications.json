@@ -78,7 +78,7 @@
     "doi": "10.1088/2058-9565/ae8881",
     "url": "https://doi.org/10.1088/2058-9565/ae8881",
     "pdf": "https://iopscience.iop.org/article/10.1088/2058-9565/ae8881/pdf",
-    "citations": 3,
+    "citations": 4,
     "openalex": "https://openalex.org/W4415254688",
     "selected": false
   },
@@ -268,7 +268,7 @@
     "doi": "10.48550/arxiv.2602.18419",
     "url": "https://doi.org/10.48550/arxiv.2602.18419",
     "pdf": "https://arxiv.org/pdf/2602.18419",
-    "citations": 5,
+    "citations": 6,
     "openalex": "https://openalex.org/W7131101568",
     "arxiv": "2602.18419",
     "selected": false
@@ -389,7 +389,7 @@
     "doi": "10.1162/neco_a_01744",
     "url": "https://doi.org/10.1162/neco_a_01744",
     "pdf": "https://arxiv.org/pdf/2406.16453",
-    "citations": 9,
+    "citations": 10,
     "openalex": "https://openalex.org/W4408098205",
     "selected": false
   },
@@ -406,7 +406,7 @@
     "type": "article",
     "doi": "10.1103/physrevlett.133.113401",
     "url": "https://doi.org/10.1103/physrevlett.133.113401",
-    "citations": 20,
+    "citations": 21,
     "openalex": "https://openalex.org/W4402439805",
     "selected": false
   },
@@ -531,7 +531,7 @@
     "doi": "10.1038/s42256-023-00735-0",
     "url": "https://doi.org/10.1038/s42256-023-00735-0",
     "pdf": "https://www.nature.com/articles/s42256-023-00735-0.pdf",
-    "citations": 177,
+    "citations": 178,
     "openalex": "https://openalex.org/W4387673980",
     "selected": true
   },
@@ -604,7 +604,7 @@
     "doi": "10.1016/j.chaos.2023.113128",
     "url": "https://doi.org/10.1016/j.chaos.2023.113128",
     "pdf": "https://www.sciencedirect.com/science/article/pii/S0960077923000292",
-    "citations": 9,
+    "citations": 10,
     "openalex": "https://openalex.org/W4318896513",
     "selected": false
   },
@@ -622,6 +622,7 @@
     "type": "conference",
     "doi": "10.52202/075280-2634",
     "url": "https://doi.org/10.52202/075280-2634",
+    "pdf": "https://proceedings.neurips.cc/paper_files/paper/2023/file/bd9ea5d671ee761a69dba811348d78ba-Paper-Conference.pdf",
     "citations": 5,
     "openalex": "https://openalex.org/W7133232221",
     "selected": false
@@ -660,7 +661,7 @@
     "doi": "10.1103/physrevlett.129.150602",
     "url": "https://doi.org/10.1103/physrevlett.129.150602",
     "pdf": "https://arxiv.org/pdf/2203.09545",
-    "citations": 33,
+    "citations": 32,
     "openalex": "https://openalex.org/W4221165577",
     "selected": true
   },
@@ -680,7 +681,7 @@
     "doi": "10.1038/s41598-022-14805-7",
     "url": "https://doi.org/10.1038/s41598-022-14805-7",
     "pdf": "https://www.nature.com/articles/s41598-022-14805-7.pdf",
-    "citations": 28,
+    "citations": 29,
     "openalex": "https://openalex.org/W4283746426",
     "selected": false
   },
@@ -704,7 +705,7 @@
     "doi": "10.1002/qute.202100140",
     "url": "https://doi.org/10.1002/qute.202100140",
     "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/qute.202100140",
-    "citations": 27,
+    "citations": 26,
     "openalex": "https://openalex.org/W3173541387",
     "note": "Front cover",
     "selected": false
@@ -723,7 +724,7 @@
     "type": "article",
     "doi": "10.1007/s42484-022-00068-y",
     "url": "https://doi.org/10.1007/s42484-022-00068-y",
-    "citations": 53,
+    "citations": 54,
     "openalex": "https://openalex.org/W3192537824",
     "selected": false
   },
@@ -757,7 +758,7 @@
     "type": "article",
     "doi": "10.1126/science.abi8175",
     "url": "https://doi.org/10.1126/science.abi8175",
-    "citations": 62,
+    "citations": 61,
     "openalex": "https://openalex.org/W4224994977",
     "selected": false
   },
@@ -883,7 +884,7 @@
     "type": "article",
     "doi": "10.1103/physreve.104.054312",
     "url": "https://doi.org/10.1103/physreve.104.054312",
-    "citations": 16,
+    "citations": 17,
     "openalex": "https://openalex.org/W3217017265",
     "selected": false
   },
@@ -920,7 +921,7 @@
     "doi": "10.1038/s41592-021-01264-7",
     "url": "https://doi.org/10.1038/s41592-021-01264-7",
     "pdf": "https://www.nature.com/articles/s41592-021-01264-7.pdf",
-    "citations": 1061,
+    "citations": 1047,
     "openalex": "https://openalex.org/W3208940117",
     "code": "https://github.com/broadinstitute/Tangram",
     "selected": true
@@ -991,6 +992,7 @@
     "venue": "Florence Research (University of Florence)",
     "type": "thesis",
     "url": "http://hdl.handle.net/2158/1227616",
+    "pdf": "https://flore.unifi.it/bitstream/2158/1227616/1/Thesis.pdf",
     "citations": 0,
     "openalex": "https://openalex.org/W3144559673",
     "selected": false
@@ -1013,7 +1015,7 @@
     "type": "article",
     "doi": "10.1038/s41534-020-00325-7",
     "url": "https://doi.org/10.1038/s41534-020-00325-7",
-    "citations": 52,
+    "citations": 51,
     "openalex": "https://openalex.org/W3004264692",
     "selected": false
   },
@@ -1051,7 +1053,7 @@
     "doi": "10.1088/2632-2153/aba220",
     "url": "https://doi.org/10.1088/2632-2153/aba220",
     "pdf": "https://iopscience.iop.org/article/10.1088/2632-2153/aba220/pdf",
-    "citations": 78,
+    "citations": 79,
     "openalex": "https://openalex.org/W3040214011",
     "selected": false
   },
@@ -1068,7 +1070,7 @@
     "doi": "10.1088/2058-9565/ab9755",
     "url": "https://doi.org/10.1088/2058-9565/ab9755",
     "pdf": "https://arxiv.org/pdf/2003.02055",
-    "citations": 84,
+    "citations": 52,
     "openalex": "https://openalex.org/W3028821650",
     "selected": false
   },
@@ -1087,7 +1089,7 @@
     "doi": "10.1088/1742-5468/ab3721",
     "url": "https://doi.org/10.1088/1742-5468/ab3721",
     "pdf": "https://arxiv.org/pdf/1905.10262",
-    "citations": 31,
+    "citations": 32,
     "openalex": "https://openalex.org/W2946344666",
     "selected": false
   },
@@ -1128,7 +1130,7 @@
     "doi": "10.1103/physrevlett.122.070603",
     "url": "https://doi.org/10.1103/physrevlett.122.070603",
     "pdf": "https://arxiv.org/pdf/1806.07814",
-    "citations": 212,
+    "citations": 213,
     "openalex": "https://openalex.org/W2808750195",
     "selected": true
   },
